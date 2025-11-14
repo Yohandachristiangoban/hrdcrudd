@@ -1,0 +1,135 @@
+
+
+body {
+    font-family: "Poppins", "Segoe UI", sans-serif;
+    background-color: #f7f9fc;
+    color: #2c3e50;
+    line-height: 1.6;
+}
+/* ====== NAVBAR ====== */
+.navbar, .fixed-header {
+    background: linear-gradient(90deg, #3c4a5a, #38414e);
+    color: #fff;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+    border: none;
+}
+
+.navbar a, .navbar-brand, .navbar-nav .nav-link {
+    color: #fff !important;
+    font-weight: 500;
+    transition: opacity 0.2s;
+}
+
+.navbar a:hover {
+    opacity: 0.85;
+}
+
+/* ====== SIDEBAR ====== */
+.sidebar, .sidebar-expand-lg {
+    background: #1e293b;
+    min-height: 100vh;
+    padding-top: 1rem;
+    color: #eef1f5;
+}
+
+.sidebar a {
+    color: #cbd5e1 !important;
+    font-weight: 500;
+    display: block;
+    padding: 10px 20px;
+    margin: 4px 10px;
+    border-radius: 8px;
+    transition: all 0.25s ease-in-out;
+}
+
+.sidebar a:hover, .sidebar .active {
+    background-color: #314356 !important;
+    color: #fff !important;
+}
+
+/* ====== TABLE ====== */
+.table {
+    border-collapse: separate;
+    border-spacing: 0;
+    width: 100%;
+    border-radius: 10px;
+    overflow: hidden;
+    background: #fff;
+}
+
+.table thead th {
+    background: #0d0d0e;
+    color: #fff;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    border: none;
+}
+
+.table tbody tr {
+    transition: background 0.2s ease;
+}
+
+.table tbody tr:hover {
+    background-color: #f1f5fb;
+}
+
+.table td {
+    vertical-align: middle !important;
+}
+
+/* ====== FORM INPUT ====== */
+input[type=text],
+input[type=email],
+input[type=number],
+select,
+textarea {
+    border-radius: 8px;
+    border: 1px solid #d1d5db;
+    padding: 8px 12px;
+    transition: border-color 0.2s ease, box-shadow 0.2s;
+}
+
+input:focus, select:focus, textarea:focus {
+    border-color: #3b5877;
+    box-shadow: 0 0 0 0.15rem rgba(0,123,255,0.25);
+    outline: none;
+}
+
+/* ====== FOOTER ====== */
+footer, .fixed-footer {
+    background-color: #1e293b;
+    color: #f1f5f9;
+    
+    padding: 10px;
+    font-size: 0.9rem;
+    letter-spacing: 0.3px;
+}
+
+/* ====== RESPONSIVE ====== */
+@media (max-width: 992px) {
+    .sidebar {
+        min-height: auto;
+    }
+    .card {
+        margin: 10px;
+    }
+}
+
+/* ====== Judul Halaman Utama / Aplikasi SICMAS ====== */
+h1, h2, h3, .page-title, .app-title {
+    color: #3f4f65; /* biru elegan dan kontras */
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    text-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    margin-bottom: 15px; 
+}
+
+.sidebar-brand .brand-text{ 
+    font-family: "Stack Sans Notch", sans-serif;
+    color: black;
+    font-size: 30px;
+}
+.sidebar-brand{
+    background-color: #007bff !important;
+}
+
